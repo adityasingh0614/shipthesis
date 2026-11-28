@@ -201,7 +201,7 @@ export default function SaasDevelopmentPage() {
         },
         {
           q: "Where are you based, and how do we communicate?",
-          a: "We work remotely from India. Calls are scheduled in your time zone, with a dedicated Slack Connect channel, GitHub pull requests, and a weekly live video demo every Friday.",
+          a: "We work remotely. Calls are scheduled in your time zone, with a dedicated Slack Connect channel, GitHub pull requests, and a weekly live video demo every Friday.",
         },
         {
           q: "What happens after launch?",

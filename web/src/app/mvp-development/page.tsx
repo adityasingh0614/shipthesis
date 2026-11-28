@@ -208,7 +208,7 @@ export default function MvpDevelopmentPage() {
         },
         {
           q: "Where are you based, and how do we communicate?",
-          a: "We work remotely from India. Calls are scheduled in your time zone, with a private Slack Connect channel and a weekly video demo.",
+          a: "We work remotely. Calls are scheduled in your time zone, with a private Slack Connect channel and a weekly video demo.",
         },
         {
           q: "What happens after launch?",

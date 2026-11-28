@@ -106,13 +106,9 @@ const jsonLd = {
         "UX / UI Design",
       ],
       areaServed: "Worldwide",
-      address: {
-        "@type": "PostalAddress",
-        addressCountry: "IN",
-      },
       founder: {
         "@type": "Person",
-        name: "Aditya Kumar Singh",
+        name: "Aditya Singh",
         jobTitle: "Founder",
         sameAs: [
           "https://github.com/adityasingh0614",

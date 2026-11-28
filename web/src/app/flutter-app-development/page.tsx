@@ -214,7 +214,7 @@ export default function FlutterAppDevelopmentPage() {
         },
         {
           q: "Where are you based and how do we collaborate across time zones?",
-          a: "We work remotely from India. Calls are scheduled in your time zone, with a private Slack Connect channel and fresh TestFlight and Android builds every Friday with video demo walkthroughs.",
+          a: "We work remotely. Calls are scheduled in your time zone, with a private Slack Connect channel and fresh TestFlight and Android builds every Friday with video demo walkthroughs.",
         },
         {
           q: "What happens after launch?",
