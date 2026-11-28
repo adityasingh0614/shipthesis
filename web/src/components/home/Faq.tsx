@@ -1,6 +1,3 @@
-"use client";
-
-import { useState } from "react";
 import {
   ListChecks,
   ArrowsClockwise,
@@ -68,11 +65,7 @@ const ITEMS = [
   },
 ];
 
-const VISIBLE = 5; // top 5 shown by default; the rest are behind "Show more"
-
 export function Faq() {
-  const [showAll, setShowAll] = useState(false);
-
   return (
     <section id="faq" className={styles.section} aria-labelledby="faq-title">
       <div className={styles.inner}>
@@ -86,48 +79,35 @@ export function Faq() {
         </div>
 
         <div className={styles.list}>
-          {ITEMS.map((item, i) => {
-            const isHidden = !showAll && i >= VISIBLE;
-            return (
-              <details
-                key={item.q}
-                className={`${styles.item} ${isHidden ? styles.itemHidden : ""}`}
-                open={i === 0}
-              >
-                <summary className={styles.question}>
-                  <span className={styles.questionText}>{item.q}</span>
-                  <svg
-                    className={styles.chevron}
-                    width="18"
-                    height="18"
-                    viewBox="0 0 18 18"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M4.5 7 9 11.5 13.5 7"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </summary>
-                <p className={styles.answer}>{item.a}</p>
-              </details>
-            );
-          })}
+          {ITEMS.map((item, i) => (
+            <details
+              key={item.q}
+              className={styles.item}
+              open={i === 0}
+            >
+              <summary className={styles.question}>
+                <span className={styles.questionText}>{item.q}</span>
+                <svg
+                  className={styles.chevron}
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4.5 7 9 11.5 13.5 7"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </summary>
+              <p className={styles.answer}>{item.a}</p>
+            </details>
+          ))}
         </div>
-
-        {!showAll && ITEMS.length > VISIBLE && (
-          <button
-            type="button"
-            className={styles.more}
-            onClick={() => setShowAll(true)}
-          >
-            Show {ITEMS.length - VISIBLE} more questions
-          </button>
-        )}
 
         <div className={styles.endCta}>
           <BookingCta
