@@ -290,7 +290,7 @@ export function ServicePageLayout({
         <div className={styles.inner}>
           <div className={styles.sectionHead}>
             <span className={styles.sectionEyebrow}>Target Fit</span>
-            <h2 className={styles.sectionTitle}>Built for specific founder needs</h2>
+            <h2 className={styles.sectionTitle}>Built for founders who value weekly proof</h2>
             <p className={styles.sectionLede}>
               We do not try to be everything for everyone. We do our best work when project requirements match our exact architectural focus.
             </p>
@@ -450,7 +450,7 @@ export function ServicePageLayout({
         <div className={styles.inner}>
           <div className={styles.sectionHead}>
             <span className={styles.sectionEyebrow}>What You Get</span>
-            <h2 className={styles.sectionTitle}>Everything you need to launch with confidence</h2>
+            <h2 className={styles.sectionTitle}>Your code in your GitHub from day one</h2>
             <p className={styles.sectionLede}>
               No endless slide decks or vague wireframes. You receive tested, production-grade software and full intellectual property ownership.
             </p>

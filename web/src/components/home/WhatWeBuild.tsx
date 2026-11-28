@@ -30,7 +30,7 @@ export function WhatWeBuild() {
       <div className={styles.inner}>
         <div className={styles.head}>
           <h2 id="build-title" className={styles.title}>
-            What we build
+            Flutter apps, Next.js SaaS, and checked AI
           </h2>
           <p className={styles.lede}>
             Everything your product needs to go live.

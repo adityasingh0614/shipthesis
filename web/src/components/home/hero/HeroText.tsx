@@ -6,8 +6,8 @@ export function HeroText() {
   return (
     <>
       <h1 id="hero-title" className={styles.title}>
-        <span className={styles.titleMuted}>From first idea</span>{" "}
-        <span className={styles.titleLine}>to a live product.</span>
+        <span className={styles.titleMuted}>Mobile Apps &amp; SaaS MVPs</span>{" "}
+        <span className={styles.titleLine}>Shipped in Weeks.</span>
       </h1>
       <p className={styles.sub}>
         We build mobile apps and SaaS MVPs for founders. A working build on your phone every week, fixed-scope milestones, and code you own.

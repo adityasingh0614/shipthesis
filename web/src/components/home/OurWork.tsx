@@ -260,7 +260,7 @@ function ProjectCard({
 const Heading = ({ pinned = false }: { pinned?: boolean }) => (
   <div className={pinned ? styles.headPinned : styles.head}>
     <h2 id="work-title" className={styles.title}>
-      What we&apos;ve shipped
+      Client apps and SaaS we run ourselves
     </h2>
     <p className={styles.lede}>
       Apps we built for clients, and products we build and run ourselves. So we

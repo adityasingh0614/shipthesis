@@ -62,7 +62,7 @@ export function HowItWorks() {
       <div className={styles.inner}>
         <div className={styles.head}>
           <h2 id="how-title" className={styles.title}>
-            How it works
+            Working builds weekly, paid in 30/40/30 milestones
           </h2>
           <p className={styles.lede}>
             From the first call to launch, design, development, and testing move
