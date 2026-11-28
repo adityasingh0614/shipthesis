@@ -111,7 +111,6 @@ const jsonLd = {
         name: "Aditya Singh",
         jobTitle: "Founder",
         sameAs: [
-          "https://github.com/adityasingh0614",
           "https://x.com/AskMeAdi",
         ],
       },
@@ -122,7 +121,6 @@ const jsonLd = {
         url: "https://cal.com/shipthesis/20min",
       },
       sameAs: [
-        "https://github.com/adityasingh0614",
         "https://www.linkedin.com/company/shipthesis",
         "https://x.com/AskMeAdi",
         "https://cal.com/shipthesis/20min",
